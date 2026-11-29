@@ -1,0 +1,2 @@
+/* Added for the standalone copy: single images keep their proportions at every width */
+.project-module-image img { height: auto; }
